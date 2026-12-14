@@ -1,31 +1,147 @@
-Celebal Learning Engagement (CLE)
-Domain: Big Data & Enterprise Data Warehouse (EDW)
-Participant: Pranav Deokar
-Overview
-This repository contains weekly assignments for the CLE learning roadmap, covering relational databases, Python data processing, code design, dimensional modelling and cloud data engineering. The exercises use a sample of the New York City (NYC) Yellow Taxi trip dataset to connect the concepts across different assignments.
-Assignments
-Week	Module	Work covered
-1	[SQL](week01_sql/)	Database schema, filtering, joins, aggregation, common table expressions and window functions.
-2	[Python for Data Engineers](week02_python/)	CSV, JSON and Parquet ingestion, REST API integration, data cleaning, logging and exception handling.
-4	[Code Design Principles](week04_design/)	Modular Python pipeline, configuration management, reusable transformations, unit testing and code quality checks.
-5	[Data Modelling](week05_modelling/)	Star schema, fact and dimension tables, data loading, Slowly Changing Dimension Type 2 and modelling comparison.
-6	[Databricks Platform](week06_databricks/)	Unity Catalog, schemas, volumes, Parquet file analysis with Databricks SQL and GitHub integration.
+# Celebal Learning Engagement (CLE)
 
+**Name:** Pranav Deokar  
+**Domain:** Big Data & Enterprise Data Warehouse (EDW)  
+**Organization:** Celebal Technologies  
 
-Technologies Used
-Python, Pandas, PyArrow, MySQL, SQL, REST APIs, pytest, Ruff, draw.io, Azure Databricks, Unity Catalog and GitHub.
-Dataset
-The assignments use a sample of 5,000 publicly available NYC Yellow Taxi trip records and the taxi zone lookup dataset. The data includes trip timestamps, pickup and drop-off locations, trip distance, passenger count, payment type and fare details.
-- NYC Taxi & Limousine Commission – Trip Record Data
-- NYC Open Data – Yellow Taxi Trip Data
-Results
-Metric	Result
-Source records	5,000
-Records after cleaning	4,890
-SQL queries (Week 1)	13
-Unit tests passed	3/3
-Fact table records	4,890
-Total trip revenue in the cleaned sample	$130,825.61
+## Overview
 
+This repository contains weekly assignments and practical exercises
+undertaken as part of the Celebal Learning Engagement program in
+Big Data and Enterprise Data Warehouse.
 
-The cleaned sample was analysed in Azure Databricks using Unity Catalog and Databricks SQL. The trip count and total revenue matched the local database results.
+The assignments cover relational databases, Python programming,
+version control, software design principles, dimensional modelling
+and cloud-based data engineering using Azure Databricks.
+
+The NYC Taxi dataset is used to explore practical data engineering
+concepts and analytical operations.
+
+## Weekly Assignments
+
+| Week | Topic | Assignment |
+| --- | --- | --- |
+| 01 | SQL | [View Assignment](./week01_sql) |
+| 02 | Python for Data Engineers | [View Assignment](./week02_python) |
+| 03 | Git & GitHub | [View Assignment](./week03_git) |
+| 04 | Code Design Principles | [View Assignment](./week04_design) |
+| 05 | Data Modelling | [View Assignment](./week05_modelling) |
+| 06 | Databricks Platform | [View Assignment](./week06_databricks) |
+
+## Week 1 - SQL
+
+- Database creation and data loading using MySQL.
+- Data filtering, sorting and aggregation.
+- Joins and Common Table Expressions (CTEs).
+- Window functions and ranking operations.
+- Running totals and top-N analysis.
+- Analytical queries on taxi trip records.
+
+## Week 2 - Python for Data Engineers
+
+- Reading and processing CSV, JSON and Parquet files.
+- Data manipulation using Pandas and NumPy.
+- Data cleaning and transformation.
+- Handling missing and invalid records.
+- Data ingestion through REST APIs.
+- Working with structured and semi-structured data.
+
+## Week 3 - Git & GitHub
+
+Assignment scope:
+
+- Git repository initialization and version control.
+- Branch creation and management.
+- Commit management and version tracking.
+- Pull requests and collaborative development.
+- Merge conflict resolution.
+- Peer code review and Git workflows.
+
+## Week 4 - Code Design Principles
+
+- Modular programming and code organization.
+- Separation of responsibilities.
+- Configuration management.
+- Exception handling and logging.
+- Unit testing using Pytest.
+- Code quality validation using Ruff.
+
+## Week 5 - Data Modelling
+
+- Dimensional modelling using a star schema.
+- Fact and dimension table implementation.
+- Primary and foreign key relationships.
+- Slowly Changing Dimension (SCD) Type 2.
+- Historical data management.
+- Analytical queries on dimensional models.
+
+## Week 6 - Databricks Platform
+
+- Azure Databricks workspace configuration.
+- Unity Catalog creation and management.
+- Schema and volume creation.
+- Parquet file ingestion.
+- SQL warehouse configuration.
+- Data exploration using Databricks SQL.
+- Trip revenue and payment analysis.
+- GitHub integration using Databricks Git folders.
+
+## Technologies Used
+
+| Category | Technologies |
+| --- | --- |
+| Programming Languages | Python, SQL |
+| Relational Database | MySQL |
+| Data Processing | Pandas, NumPy, PyArrow |
+| Data Formats | CSV, JSON, Parquet |
+| API Integration | REST API, Requests |
+| Version Control | Git, GitHub |
+| Unit Testing | Pytest |
+| Code Quality | Ruff |
+| Cloud Platform | Microsoft Azure |
+| Data Engineering | Azure Databricks |
+| Data Governance | Unity Catalog |
+| Data Modelling | Star Schema, SCD Type 2 |
+
+## Dataset
+
+The assignments use publicly available NYC Taxi trip records
+provided by the New York City Taxi and Limousine Commission (TLC).
+
+The dataset contains information related to trip duration,
+pickup and drop-off locations, passenger count, trip distance,
+fare amount, payment type and total trip revenue.
+
+Dataset Source:
+[NYC TLC Trip Record Data](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)
+
+## Implementation Results
+
+| Parameter | Result |
+| --- | ---: |
+| Source records | 5,000 |
+| Cleaned records | 4,890 |
+| Invalid records removed | 110 |
+| Data retention | 97.8% |
+| SQL queries executed | 13 |
+| Unit tests passed | 3/3 |
+| Code quality validation | Passed |
+| Fact table records | 4,890 |
+| Total trip revenue | $130,825.61 |
+
+## Learning Outcomes
+
+- Understanding relational databases and analytical SQL.
+- Developing structured data ingestion workflows.
+- Processing and transforming multiple data formats.
+- Applying software design and testing principles.
+- Designing dimensional data warehouse models.
+- Working with cloud-based data engineering platforms.
+- Understanding version control and collaborative development.
+
+## Author
+
+**Pranav Deokar**
+
+Big Data & Enterprise Data Warehouse  
+Celebal Learning Engagement
