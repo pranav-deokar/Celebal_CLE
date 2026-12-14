@@ -1,0 +1,5 @@
+INSERT INTO dim_date SELECT DISTINCT CAST(DATE_FORMAT(pickup_at,'%Y%m%d') AS UNSIGNED),DATE(pickup_at),YEAR(pickup_at),MONTH(pickup_at),DAY(pickup_at) FROM trips;
+INSERT INTO dim_zone(zone_id,borough,zone_name,service_zone,valid_from,valid_to,is_current)
+SELECT zone_id,borough,zone_name,service_zone,'1900-01-01',NULL,TRUE FROM zones;
+INSERT INTO dim_payment SELECT DISTINCT payment_type, CASE payment_type WHEN 1 THEN 'Credit card' WHEN 2 THEN 'Cash' WHEN 3 THEN 'No charge' WHEN 4 THEN 'Dispute' WHEN 5 THEN 'Unknown' WHEN 6 THEN 'Voided trip' ELSE 'Other/unknown' END FROM trips;
+INSERT INTO fact_trips SELECT t.trip_id,d.date_key,p.zone_key,q.zone_key,m.payment_key,t.passenger_count,t.trip_distance,t.fare_amount,t.total_amount FROM trips t JOIN dim_date d ON d.full_date=DATE(t.pickup_at) JOIN dim_zone p ON p.zone_id=t.pickup_zone AND t.pickup_at>=p.valid_from AND (p.valid_to IS NULL OR t.pickup_at<p.valid_to) JOIN dim_zone q ON q.zone_id=t.dropoff_zone AND t.pickup_at>=q.valid_from AND (q.valid_to IS NULL OR t.pickup_at<q.valid_to) JOIN dim_payment m ON m.payment_key=t.payment_type;
