@@ -1,0 +1,9 @@
+2026-12-14 15:49:20,062 INFO Saved 5000 API records to /work/data/api_sample.json
+2026-12-14 15:49:20,725 INFO .csv rows: 5000
+2026-12-14 15:49:20,835 INFO .json rows: 5000
+2026-12-14 15:49:20,851 INFO .parquet rows: 5000
+2026-12-14 15:49:22,618 INFO Cleaned 4890 rows
+2026-12-14 15:49:22,674 INFO Clean rows: 4890
+2026-12-14 15:49:22,745 INFO package: mysql.connector.plugins
+2026-12-14 15:49:22,746 INFO plugin_name: caching_sha2_password
+2026-12-14 15:49:22,747 INFO AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin

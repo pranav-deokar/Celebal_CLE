@@ -1,0 +1,8 @@
+{
+  "source_rows_used": 5000,
+  "clean_rows": 4890,
+  "fact_rows": 4890,
+  "fact_revenue": "130825.61",
+  "dataset": "yellow_trips.parquet",
+  "source_reference": "NYC TLC public taxi records; API sample or local Parquet supplied by user"
+}

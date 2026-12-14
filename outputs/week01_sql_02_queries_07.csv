@@ -1,0 +1,21 @@
+trip_id,pickup_zone,dropoff_zone
+1,Sutton Place/Turtle Bay North,Upper East Side South
+2,Upper East Side North,Upper East Side South
+3,Lenox Hill West,Lenox Hill West
+4,Washington Heights South,Washington Heights South
+5,Washington Heights South,Hamilton Heights
+6,Upper West Side South,East Chelsea
+7,Murray Hill,Murray Hill
+8,Union Sq,Lower East Side
+9,Lower East Side,Murray Hill
+10,Upper East Side South,Yorkville East
+11,Upper East Side South,East Harlem South
+12,Yorkville West,Upper East Side North
+13,Upper East Side North,Manhattan Valley
+14,Sutton Place/Turtle Bay North,Lenox Hill West
+15,Lenox Hill West,Greenwich Village North
+16,Meatpacking/West Village West,Murray Hill
+17,Midtown South,Sutton Place/Turtle Bay North
+18,East Village,Gramercy
+19,West Chelsea/Hudson Yards,Flatiron
+20,Yorkville West,Gramercy

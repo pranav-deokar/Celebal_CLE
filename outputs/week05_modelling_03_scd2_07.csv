@@ -1,0 +1,3 @@
+zone_id,zone_key,zone_name,valid_from,valid_to,is_current
+1,1,Newark Airport,1900-01-01 00:00:00,2025-01-02 02:57:36,0
+1,512,Newark Airport (SCD demo),2025-01-02 02:57:36,,1
