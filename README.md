@@ -1,4 +1,4 @@
-# CLE – Big Data & EDW | Weeks 1–6
+# CLE – Big Data & EDW 
 
 A NYC Taxi training project aligned to the CLE roadmap's first six sessions. The SQL, Python, testing and modelling code is supplied; execution and real account-based evidence remain necessary.
 
