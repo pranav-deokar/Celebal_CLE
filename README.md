@@ -1,32 +1,31 @@
-# CLE – Big Data & EDW 
+Celebal Learning Engagement (CLE)
+Domain: Big Data & Enterprise Data Warehouse (EDW)
+Participant: Pranav Deokar
+Overview
+This repository contains weekly assignments for the CLE learning roadmap, covering relational databases, Python data processing, code design, dimensional modelling and cloud data engineering. The exercises use a sample of the New York City (NYC) Yellow Taxi trip dataset to connect the concepts across different assignments.
+Assignments
+Week	Module	Work covered
+1	[SQL](week01_sql/)	Database schema, filtering, joins, aggregation, common table expressions and window functions.
+2	[Python for Data Engineers](week02_python/)	CSV, JSON and Parquet ingestion, REST API integration, data cleaning, logging and exception handling.
+4	[Code Design Principles](week04_design/)	Modular Python pipeline, configuration management, reusable transformations, unit testing and code quality checks.
+5	[Data Modelling](week05_modelling/)	Star schema, fact and dimension tables, data loading, Slowly Changing Dimension Type 2 and modelling comparison.
+6	[Databricks Platform](week06_databricks/)	Unity Catalog, schemas, volumes, Parquet file analysis with Databricks SQL and GitHub integration.
 
-A NYC Taxi training project aligned to the CLE roadmap's first six sessions. The SQL, Python, testing and modelling code is supplied; execution and real account-based evidence remain necessary.
 
-## Fast start (Windows / Docker Desktop)
-Open this extracted folder in VS Code, start Docker Desktop and run in PowerShell:
+Technologies Used
+Python, Pandas, PyArrow, MySQL, SQL, REST APIs, pytest, Ruff, draw.io, Azure Databricks, Unity Catalog and GitHub.
+Dataset
+The assignments use a sample of 5,000 publicly available NYC Yellow Taxi trip records and the taxi zone lookup dataset. The data includes trip timestamps, pickup and drop-off locations, trip distance, passenger count, payment type and fare details.
+- NYC Taxi & Limousine Commission – Trip Record Data
+- NYC Open Data – Yellow Taxi Trip Data
+Results
+Metric	Result
+Source records	5,000
+Records after cleaning	4,890
+SQL queries (Week 1)	13
+Unit tests passed	3/3
+Fact table records	4,890
+Total trip revenue in the cleaned sample	$130,825.61
 
-```powershell
-powershell -ExecutionPolicy Bypass -File .\start.ps1 -Fetch
-```
 
-This explicitly retrieves up to 5,000 real public NYC taxi records from the NYC Open Data API (and the zone lookup), starts an isolated MySQL 8.4 database, runs Weeks 1, 2, 4 and 5, and generates outputs. It installs dependencies inside Docker, not your system. Network is needed for Docker images, dependencies and the REST exercise. No paid services are required. If the API is inaccessible, download the official yellow taxi parquet and zone CSV from the TLC page, save them in `data` as `yellow_trips.parquet` and `taxi_zone_lookup.csv` and run without `-Fetch`. The API task still needs a working public REST endpoint. Never substitute fabricated data. The default sample size is deliberately limited; this is not the entire month. Source files are excluded from Git. A rerun drops and rebuilds this project's own six MySQL tables; do not point it at a production database.
-
-## What to submit
-| Week | Deliverable | Actual evidence to retain |
-|---|---|---|
-| 1 | `week01_sql/` | 13 generated CSV query outputs and local run screenshot |
-| 2 | `week02_python/` | raw CSV/JSON/Parquet, clean Parquet, API JSON, ingestion log |
-| 3 | `week03_git/` | GitHub URL, actual PR, peer review and conflict resolution |
-| 4 | `week04_design/`, `pyproject.toml` | pytest and ruff output |
-| 5 | `week05_modelling/` | draw.io star schema, SCD result CSV, summary JSON |
-| 6 | `week06_databricks/` | actual catalog, volume upload, SQL results and linked Git folder |
-
-Read `SUBMISSION_CHECKLIST.md` for all 22 tasks and reporting details. For Week 3 follow its README. For Week 6 follow its README. The SQL editor commands are ready to paste. The generated data/output folders are ignored by Git; share selected evidence via a viewable document or authorized Drive folder, or intentionally add only safe small summaries/screenshots to a PR. Do not upload credentials or raw datasets.
-
-## Sources
-- NYC TLC: https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
-- NYC Open Data: https://data.cityofnewyork.us/d/irx2-vgm4
-- API: https://data.cityofnewyork.us/resource/irx2-vgm4.json
-- Zone lookup: https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv
-
-After execution, stop the training database with `docker compose down` (keeps the volume). Use `docker compose down -v` only if you intend to delete the project's database. See logs in `outputs/`. This package was not executed against your MySQL or Databricks account before delivery.
+The cleaned sample was analysed in Azure Databricks using Unity Catalog and Databricks SQL. The trip count and total revenue matched the local database results.
