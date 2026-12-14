@@ -1,0 +1,30 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?Run start.ps1}
+      MYSQL_DATABASE: cle_taxi
+      MYSQL_USER: cle_user
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD:?Run start.ps1}
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    volumes:
+      - mysql_data:/var/lib/mysql
+  runner:
+    build: .
+    working_dir: /work
+    volumes:
+      - .:/work
+    environment:
+      MYSQL_HOST: mysql
+      MYSQL_USER: cle_user
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+      MYSQL_DATABASE: cle_taxi
+    depends_on:
+      mysql:
+        condition: service_healthy
+volumes:
+  mysql_data:
