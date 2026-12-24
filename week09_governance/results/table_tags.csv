@@ -1,0 +1,4 @@
+catalog_name,schema_name,table_name,tag_name,tag_value
+cle_taxi,training,week09_governance,domain,transportation
+cle_taxi,training,week09_governance,classification,restricted
+cle_taxi,training,week09_governance,purpose,training
