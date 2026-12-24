@@ -28,6 +28,7 @@ concepts and analytical operations.
 | 05 | Data Modelling | [View Assignment](./week05_modelling) |
 | 06 | Databricks Platform | [View Assignment](./week06_databricks) |
 | 07 | Spark Fundamentals | [View Assignment](./week07_spark) |
+| 08 | Delta Lake Fundamentals | [View Assignment](./week08_delta_lake) |
 
 ## Week 1 - SQL
 
@@ -94,6 +95,13 @@ Assignment scope:
 - Rank destinations per pickup zone using window functions.
 - Inspect the initial Spark physical plan and identify shuffle operations.
 
+## Week 8 - Delta Lake Fundamentals
+
+- Create managed Delta tables and inspect transaction history.
+- Apply corrections with MERGE INTO.
+- Use time travel and restore a previous table version.
+- Run OPTIMIZE and VACUUM with standard retention.
+
 ## Technologies Used
 
 | Category | Technologies |
@@ -107,7 +115,7 @@ Assignment scope:
 | Unit Testing | Pytest |
 | Code Quality | Ruff |
 | Cloud Platform | Microsoft Azure |
-| Data Engineering | Azure Databricks |
+| Data Engineering | Azure Databricks, Delta Lake |
 | Data Governance | Unity Catalog |
 | Data Modelling | Star Schema, SCD Type 2 |
 
@@ -138,6 +146,7 @@ Dataset Source:
 | Total trip revenue | $130,825.61 |
 | Spark DataFrame exercises | 10 |
 | Ranked routes (Week 7) | 227 |
+| Delta records after merge and restore (Week 8) | 4,891 |
 
 ## Learning Outcomes
 
