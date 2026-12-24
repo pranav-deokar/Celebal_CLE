@@ -1,0 +1,4 @@
+principal,action_type,object_type,object_key
+cle_analysts,SELECT,TABLE,cle_taxi.training.week09_governance
+cle_engineers,MODIFY,TABLE,cle_taxi.training.week09_governance
+cle_engineers,SELECT,TABLE,cle_taxi.training.week09_governance
