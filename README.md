@@ -30,6 +30,7 @@ concepts and analytical operations.
 | 07 | Spark Fundamentals | [View Assignment](./week07_spark) |
 | 08 | Delta Lake Fundamentals | [View Assignment](./week08_delta_lake) |
 | 09 | Data Governance Fundamentals | [View Assignment](./week09_governance) |
+| 10 | Azure Data Engineering | [View Assignment](./week10_azure) |
 
 ## Week 1 - SQL
 
@@ -110,6 +111,13 @@ Assignment scope:
 - Verify access policies, table ownership and lineage.
 - Add descriptive comments, classification tags and an access matrix.
 
+## Week 10 - Azure Data Engineering
+
+- Configure Azure resources, budgets and ADLS Gen2.
+- Convert CSV to Parquet using Azure Data Factory.
+- Use Lookup and ForEach for parameterised SQL ingestion.
+- Test Logic App failure email delivery.
+
 ## Technologies Used
 
 | Category | Technologies |
@@ -123,7 +131,7 @@ Assignment scope:
 | Unit Testing | Pytest |
 | Code Quality | Ruff |
 | Cloud Platform | Microsoft Azure |
-| Data Engineering | Azure Databricks, Delta Lake |
+| Data Engineering | Azure Databricks, Delta Lake, Azure Data Factory, ADLS Gen2, Azure SQL Database, Azure Logic Apps |
 | Data Governance | Unity Catalog |
 | Data Modelling | Star Schema, SCD Type 2 |
 
@@ -157,6 +165,8 @@ Dataset Source:
 | Delta records after merge and restore (Week 8) | 4,891 |
 | Analyst-only visible records (Week 9) | 4,040 |
 | Engineer and analyst combined membership visible records (Week 9) | 4,891 |
+| Azure SQL records verified (Week 10) | 5,000 |
+| CSV to Parquet size reduction (Week 10) | 70.1% |
 
 ## Learning Outcomes
 
