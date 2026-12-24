@@ -27,6 +27,7 @@ concepts and analytical operations.
 | 04 | Code Design Principles | [View Assignment](./week04_design) |
 | 05 | Data Modelling | [View Assignment](./week05_modelling) |
 | 06 | Databricks Platform | [View Assignment](./week06_databricks) |
+| 07 | Spark Fundamentals | [View Assignment](./week07_spark) |
 
 ## Week 1 - SQL
 
@@ -86,13 +87,20 @@ Assignment scope:
 - Trip revenue and payment analysis.
 - GitHub integration using Databricks Git folders.
 
+## Week 7 - Spark Fundamentals
+
+- Read and inspect Parquet data using PySpark DataFrames.
+- Perform ten DataFrame operations, including joins and aggregations.
+- Rank destinations per pickup zone using window functions.
+- Inspect the initial Spark physical plan and identify shuffle operations.
+
 ## Technologies Used
 
 | Category | Technologies |
 | --- | --- |
 | Programming Languages | Python, SQL |
 | Relational Database | MySQL |
-| Data Processing | Pandas, NumPy, PyArrow |
+| Data Processing | Pandas, NumPy, PyArrow, Apache Spark (PySpark) |
 | Data Formats | CSV, JSON, Parquet |
 | API Integration | REST API, Requests |
 | Version Control | Git, GitHub |
@@ -128,6 +136,8 @@ Dataset Source:
 | Code quality validation | Passed |
 | Fact table records | 4,890 |
 | Total trip revenue | $130,825.61 |
+| Spark DataFrame exercises | 10 |
+| Ranked routes (Week 7) | 227 |
 
 ## Learning Outcomes
 
