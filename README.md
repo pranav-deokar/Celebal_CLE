@@ -29,6 +29,7 @@ concepts and analytical operations.
 | 06 | Databricks Platform | [View Assignment](./week06_databricks) |
 | 07 | Spark Fundamentals | [View Assignment](./week07_spark) |
 | 08 | Delta Lake Fundamentals | [View Assignment](./week08_delta_lake) |
+| 09 | Data Governance Fundamentals | [View Assignment](./week09_governance) |
 
 ## Week 1 - SQL
 
@@ -102,6 +103,13 @@ Assignment scope:
 - Use time travel and restore a previous table version.
 - Run OPTIMIZE and VACUUM with standard retention.
 
+## Week 9 - Data Governance Fundamentals
+
+- Configure Unity Catalog account groups and table privileges.
+- Apply column masking and row-level filtering.
+- Verify access policies, table ownership and lineage.
+- Add descriptive comments, classification tags and an access matrix.
+
 ## Technologies Used
 
 | Category | Technologies |
@@ -147,6 +155,8 @@ Dataset Source:
 | Spark DataFrame exercises | 10 |
 | Ranked routes (Week 7) | 227 |
 | Delta records after merge and restore (Week 8) | 4,891 |
+| Analyst-only visible records (Week 9) | 4,040 |
+| Engineer and analyst combined membership visible records (Week 9) | 4,891 |
 
 ## Learning Outcomes
 
