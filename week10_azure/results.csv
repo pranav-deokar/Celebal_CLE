@@ -1,0 +1,19 @@
+stage,metric,value,unit
+CSV to Parquet,status,Succeeded,
+CSV to Parquet,rows_read,5000,rows
+CSV to Parquet,rows_written,5000,rows
+CSV to Parquet,files_read,1,files
+CSV to Parquet,files_written,1,files
+CSV to Parquet,data_read,586.521,KB
+CSV to Parquet,data_written,175.399,KB
+CSV to Parquet,size_reduction,70.1,percent
+CSV to Parquet,duration,18,seconds
+CSV to Parquet,throughput,83.789,KB/s
+CSV to Parquet,DIUs,4,
+CSV to Parquet,parallel_copies,1,
+SQL ingestion,Lookup_Config,Succeeded,
+SQL ingestion,ForEach_File,Succeeded,
+SQL ingestion,Copy_To_SQL,Succeeded,
+SQL ingestion,final_sql_count,5000,rows
+Logic App,email_delivery,Verified,
+Logic App,dynamic_email_fields,Literal expressions,
